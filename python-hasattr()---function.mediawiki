@@ -3,22 +3,16 @@ Python的hasattr() getattr() setattr() 函数使用方法详解
 hasattr(object, name)
 判断一个对象里面是否有name属性或者name方法，返回BOOL值，有name特性返回True， 否则返回False。
 需要注意的是name要用括号括起来
-
-
-复制代码
  1 >>> class test():
  2 ...     name="xiaohua"
  3 ...     def run(self):
- 4 ...             return "HelloWord"
- 5 ...
+ 4 ...             return "HelloWord" 5 ...
  6 >>> t=test()
  7 >>> hasattr(t, "name") #判断对象有name属性
  8 True
  9 >>> hasattr(t, "run")  #判断对象有run方法
 10 True
 11 >>>
-
-复制代码
 
 getattr(object, name[,default])
 获取对象object的属性或者方法，如果存在打印出来，如果不存在，打印出默认值，默认值可选。
@@ -93,3 +87,5 @@ setattr(object, name, values)
 14 '18'
 15 >>>
 
+
+***
